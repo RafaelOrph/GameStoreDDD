@@ -1,0 +1,625 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\entities\\entities\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\entities\\entities\\enums\\enumestadocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\enumestadocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\entities\\entities\\enums\\tipoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\tipoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\entities\\entities\\comprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\comprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\controllers\\comprausuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\comprausuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\data\\myuserclaimsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\data\\myuserclaimsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\views\\comprausuario\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\comprausuario\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\infrastructure\\repository\\repositories\\repositorygame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\repositories\\repositorygame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\applicationapp\\openapp\\appcomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\openapp\\appcomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\infrastructure\\migrations\\20260116162933_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260116162933_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\infrastructure\\configuration\\contextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configuration\\contextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\domain\\interfaces\\interfaceservices\\iservicecomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfaceservices\\iservicecomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\infrastructure\\repository\\repositories\\repositorycomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\repositories\\repositorycomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\infrastructure\\repository\\generics\\repositorygenerics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\generics\\repositorygenerics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\domain\\services\\servicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\services\\servicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\domain\\interfaces\\interfacecomprausuario\\icomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfacecomprausuario\\icomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\domain\\interfaces\\interfacegame\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfacegame\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\entities\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\entities\\entities\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\applicationapp\\interfaces\\interfacecomprausuarioapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\interfaces\\interfacecomprausuarioapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\applicationapp\\interfaces\\interfaceproductapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\interfaces\\interfaceproductapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\e-commerce-aula-16\\ecommerceddd\\ecommerceddd\\web_ecommerce\\views\\games\\listarprodutoscarrinhousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\listarprodutoscarrinhousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\CompraUsuario.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\CompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\CompraUsuario.cs",
+              "RelativeToolTip": "Entities\\Entities\\CompraUsuario.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAvwDEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:46:33.6Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Startup.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Startup.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Startup.cs",
+              "RelativeToolTip": "Web_ECommerce\\Startup.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:31:04.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Program.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Program.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Program.cs",
+              "RelativeToolTip": "Web_ECommerce\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:30:39.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyUserClaimsFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
+              "RelativeToolTip": "Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:28:37.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompraUsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "RelativeToolTip": "Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwIAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:59:12.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T17:38:08.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TipoUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Enums\\TipoUsuario.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\Enums\\TipoUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Enums\\TipoUsuario.cs",
+              "RelativeToolTip": "Entities\\Entities\\Enums\\TipoUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:53:08.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TipoEntrega.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Enums\\TipoEntrega.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\Enums\\TipoEntrega.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Enums\\TipoEntrega.cs",
+              "RelativeToolTip": "Entities\\Entities\\Enums\\TipoEntrega.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:52:48.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnumEstadoCompra.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
+              "RelativeToolTip": "Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T13:42:14.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Web_ECommerce\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Web_ECommerce\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-16T17:34:47.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Web_ECommerce\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:37:16.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FinalizarCompra.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T14:35:33.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Web_ECommerce\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:26:32.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "Web_ECommerce\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAADwv2QAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:32:46.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\appsettings.json",
+              "RelativeDocumentMoniker": "Web_ECommerce\\appsettings.json",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\appsettings.json",
+              "RelativeToolTip": "Web_ECommerce\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-16T16:22:43.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260116162933_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Migrations\\20260116162933_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260116162933_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Migrations\\20260116162933_InitialCreate.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20260116162933_InitialCreate.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:29:33.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppCompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
+              "RelativeDocumentMoniker": "ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
+              "RelativeToolTip": "ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwvzsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:21:21.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RepositoryGame.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:32:01.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IServiceCompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:20:56.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ContextBase.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Configuration\\ContextBase.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configuration\\ContextBase.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Configuration\\ContextBase.cs",
+              "RelativeToolTip": "Infrastructure\\Configuration\\ContextBase.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA7wCYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:31:47.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RepositoryCompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:32:07.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RepositoryGenerics.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:31:55.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ICompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:31:36.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ServiceGame.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Services\\ServiceGame.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\ServiceGame.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Services\\ServiceGame.cs",
+              "RelativeToolTip": "Domain\\Services\\ServiceGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T13:53:19.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IGame.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Interfaces\\InterfaceGame\\IGame.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\InterfaceGame\\IGame.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Interfaces\\InterfaceGame\\IGame.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\InterfaceGame\\IGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:20:33.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Game.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\Game.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Game.cs",
+              "RelativeToolTip": "Entities\\Entities\\Game.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:19:26.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Base.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\Base.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities\\Base.cs",
+              "RelativeToolTip": "Entities\\Entities\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:19:22.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:38:03.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:13:14.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:13:01.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:06:07.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ListarProdutosCarrinhoUsuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:02:35.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T12:55:35.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "InterfaceProductApp.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "RelativeDocumentMoniker": "ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "RelativeToolTip": "ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:54:58.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "InterfaceCompraUsuarioApp.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "RelativeDocumentMoniker": "ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "RelativeToolTip": "ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:54:49.04Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.deps.json
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.runtimeconfig.json
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.runtimeconfig.dev.json
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.dll
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.pdb
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.csproj.AssemblyReference.cache
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.AssemblyInfoInputs.cache
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.AssemblyInfo.cs
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.csproj.CoreCompileInputs.cache
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.sourcelink.json
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.dll
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.pdb
+C:\Users\james bond\Documents\projetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.genruntimeconfig.cache
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.deps.json
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.runtimeconfig.json
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.runtimeconfig.dev.json
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.dll
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.pdb
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.csproj.AssemblyReference.cache
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.AssemblyInfoInputs.cache
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.AssemblyInfo.cs
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.csproj.CoreCompileInputs.cache
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.sourcelink.json
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.dll
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.pdb
+C:\Users\james bond\Documents\MeusProjetos\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.genruntimeconfig.cache
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.deps.json
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.runtimeconfig.json
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.runtimeconfig.dev.json
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.dll
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\bin\Debug\netcoreapp3.1\Entities.pdb
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.csproj.AssemblyReference.cache
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.AssemblyInfoInputs.cache
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.AssemblyInfo.cs
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.csproj.CoreCompileInputs.cache
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.sourcelink.json
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.dll
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.pdb
+C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\Entities\obj\Debug\netcoreapp3.1\Entities.genruntimeconfig.cache
