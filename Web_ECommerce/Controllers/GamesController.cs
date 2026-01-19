@@ -56,7 +56,6 @@ namespace Web_ECommerce.Controllers
             return View();
         }
 
-        // POST: GamesController/Create
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(Game Game)
@@ -96,7 +95,6 @@ namespace Web_ECommerce.Controllers
             return View(await _InterfaceGameApp.GetEntityById(id));
         }
 
-        // POST: GamesController/Edit/5
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, Game Game)

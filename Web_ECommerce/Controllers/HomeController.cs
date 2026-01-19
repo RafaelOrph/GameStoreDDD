@@ -6,18 +6,16 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Web_ECommerce.Models;
-using ApplicationApp.Interfaces; // 1. Namespace da Interface
-using Entities.Entities;         // 2. Namespace da Entidade
+using ApplicationApp.Interfaces;
+using Entities.Entities;
 
 namespace Web_ECommerce.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly ILogger<HomeController> _logger;
-        // 3. Declaramos a interface para poder usar os métodos do banco
+        private readonly ILogger<HomeController> _logger;        
         private readonly InterfaceGameApp _interfaceGameApp;
 
-        // 4. Injetamos a interface no construtor
         public HomeController(ILogger<HomeController> logger, InterfaceGameApp interfaceGameApp)
         {
             _logger = logger;
@@ -34,7 +32,7 @@ namespace Web_ECommerce.Controllers
 
                 listaGames = listaGames.Where(g => g.Nome.Contains(buscarDescricao, StringComparison.OrdinalIgnoreCase)
                                                 || g.Descricao.Contains(buscarDescricao, StringComparison.OrdinalIgnoreCase))
-                                       .ToList();
+                                                .ToList();
             }
 
             return View(listaGames);

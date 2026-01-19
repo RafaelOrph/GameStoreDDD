@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj": {}
+    "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj": {
+    "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj",
+        "projectUniqueName": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj",
         "projectName": "ApplicationApp",
-        "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj",
-        "packagesPath": "C:\\Users\\james bond\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\obj\\",
+        "projectPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\ApplicationApp.csproj",
+        "packagesPath": "C:\\Users\\Timeware\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\james bond\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Timeware\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,17 +26,18 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "netcoreapp3.1": {
             "targetAlias": "netcoreapp3.1",
             "projectReferences": {
-              "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj"
+              "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Domain.csproj"
               },
-              "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
-                "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj"
+              "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
+                "projectPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities.csproj"
               }
             }
           }
@@ -76,20 +77,20 @@
         }
       }
     },
-    "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj": {
+    "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj",
-        "packagesPath": "C:\\Users\\james bond\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\obj\\",
+        "projectPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\Timeware\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\james bond\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Timeware\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -98,14 +99,15 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "netcoreapp3.1": {
             "targetAlias": "netcoreapp3.1",
             "projectReferences": {
-              "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
-                "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj"
+              "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
+                "projectPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities.csproj"
               }
             }
           }
@@ -145,20 +147,20 @@
         }
       }
     },
-    "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
+    "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj",
+        "projectUniqueName": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities.csproj",
         "projectName": "Entities",
-        "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj",
-        "packagesPath": "C:\\Users\\james bond\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\obj\\",
+        "projectPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities.csproj",
+        "packagesPath": "C:\\Users\\Timeware\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\james bond\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Timeware\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -167,6 +169,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {

@@ -1,8 +1,8 @@
 {
   "runtimeOptions": {
     "additionalProbingPaths": [
-      "C:\\Users\\james bond\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\james bond\\.nuget\\packages",
+      "C:\\Users\\Timeware\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Timeware\\.nuget\\packages",
       "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
     ]
   }

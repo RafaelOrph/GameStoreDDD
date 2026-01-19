@@ -16,14 +16,16 @@
 </form>
 
 <div class="row" id="DivVenda">
-    <table class="table">
-        <thead>
+    <table class="table table-hover align-middle">
+        <thead class="table-light">
             <tr>
                 <th>@Html.DisplayNameFor(model => model.Nome)</th>
-                <th>Imagem</th>
                 <th>@Html.DisplayNameFor(model => model.Descricao)</th>
-                <th>@Html.DisplayNameFor(model => model.Valor)</th>
-                <th>@Html.DisplayNameFor(model => model.QtdEstoque)</th>
+
+                <th class="text-center">@Html.DisplayNameFor(model => model.Valor)</th>
+                <th class="text-center">@Html.DisplayNameFor(model => model.QtdEstoque)</th>
+
+                <th class="text-center">Ações</th>
             </tr>
         </thead>
         <tbody>
@@ -32,21 +34,32 @@
                 foreach (var item in Model)
                 {
                     <tr>
-                        <td>@Html.DisplayFor(modelItem => item.Nome)</td>
-                        <td>
-                            @if (!string.IsNullOrWhiteSpace(item.Url))
-                            {
-                                <img width="80" height="80" src="@item.Url" />
-                            }
-                        </td>
+                        <td class="fw-bold">@Html.DisplayFor(modelItem => item.Nome)</td>
+
                         <td>@Html.DisplayFor(modelItem => item.Descricao)</td>
-                        <td>@Html.DisplayFor(modelItem => item.Valor)</td>
-                        <td>@Html.DisplayFor(modelItem => item.QtdEstoque)</td>
-                        <td>
-                            <a asp-controller="Games" asp-action="Details" asp-route-id="@item.Id">Comprar</a>
+
+                        <td class="text-center">@Html.DisplayFor(modelItem => item.Valor)</td>
+
+                        <td class="text-center">@Html.DisplayFor(modelItem => item.QtdEstoque)</td>
+
+                        <td class="text-center">
+                            <a asp-controller="CompraUsuario"
+                               asp-action="Comprar"
+                               asp-route-id="@item.Id"
+                               class="btn btn-primary btn-sm">
+                                Comprar
+                            </a>
                         </td>
                     </tr>
                 }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="5" class="text-center text-muted py-4">
+                        Nenhum jogo encontrado.
+                    </td>
+                </tr>
             }
         </tbody>
     </table>

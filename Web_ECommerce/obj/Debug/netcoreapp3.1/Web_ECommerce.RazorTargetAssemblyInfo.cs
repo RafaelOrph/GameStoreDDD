@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyProductAttribute("Web_ECommerce")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35e10700d01f02fb7cd52a179343ce24b463b34d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+968ed855d914b66bbba848082efa9c3e097e0082")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Web_ECommerce.Views")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 

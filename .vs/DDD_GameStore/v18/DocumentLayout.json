@@ -1,154 +1,166 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\",
+  "WorkspaceRootPath": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\applicationapp\\interfaces\\interfaceproductapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\interfaces\\interfaceproductapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\entities\\entities\\comprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\comprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\applicationapp\\interfaces\\interfacegenericaapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\interfaces\\interfacegenericaapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\games\\listarprodutoscarrinhousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\listarprodutoscarrinhousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\controllers\\comprausuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\comprausuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\infrastructure\\migrations\\20260118203804_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260118203804_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\entities\\entities\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\entities\\entities\\enums\\enumestadocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\enumestadocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\entities\\entities\\enums\\tipoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\tipoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\data\\myuserclaimsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\data\\myuserclaimsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\comprausuario\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\comprausuario\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\infrastructure\\repository\\repositories\\repositorygame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\repositories\\repositorygame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\applicationapp\\openapp\\appcomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\openapp\\appcomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\infrastructure\\configuration\\contextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configuration\\contextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\domain\\interfaces\\interfaceservices\\iservicecomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfaceservices\\iservicecomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\infrastructure\\repository\\repositories\\repositorycomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\repositories\\repositorycomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\infrastructure\\repository\\generics\\repositorygenerics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\generics\\repositorygenerics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\domain\\services\\servicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\services\\servicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\domain\\interfaces\\interfacecomprausuario\\icomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfacecomprausuario\\icomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\domain\\interfaces\\interfacegame\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfacegame\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\entities\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\entities\\entities\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\web_ecommerce\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\applicationapp\\interfaces\\interfacecomprausuarioapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\applicationapp\\interfaces\\interfacecomprausuarioapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\interfaces\\interfacecomprausuarioapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\james bond\\documents\\projetos\\gamestoreddd\\applicationapp\\interfaces\\interfaceproductapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\interfaces\\interfaceproductapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\comprausuario\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\comprausuario\\finalizarcompra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\controllers\\comprausuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\comprausuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\infrastructure\\repository\\repositories\\repositorycomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\repositories\\repositorycomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\entities\\entities\\comprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\comprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\comprausuario\\minhascompras.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\comprausuario\\minhascompras.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\games\\listarprodutoscarrinhousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\listarprodutoscarrinhousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\models\\helpqrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\models\\helpqrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\entities\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\infrastructure\\migrations\\20260118203804_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260118203804_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\entities\\entities\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\entities\\entities\\enums\\enumestadocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\enumestadocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\entities\\entities\\enums\\tipoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\enums\\tipoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\data\\myuserclaimsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\data\\myuserclaimsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\infrastructure\\repository\\repositories\\repositorygame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\repositories\\repositorygame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\applicationapp\\openapp\\appcomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D295E5-1F86-4D8F-96C2-F8C78BEA1A7D}|ApplicationApp\\ApplicationApp.csproj|solutionrelative:applicationapp\\openapp\\appcomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\infrastructure\\configuration\\contextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configuration\\contextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\domain\\interfaces\\interfaceservices\\iservicecomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfaceservices\\iservicecomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\infrastructure\\repository\\generics\\repositorygenerics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBBE57BF-196B-4B61-AE15-48073B8DD1DC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\generics\\repositorygenerics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\domain\\services\\servicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\services\\servicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\domain\\interfaces\\interfacecomprausuario\\icomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfacecomprausuario\\icomprausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\domain\\interfaces\\interfacegame\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C930362-19BD-4B4C-A6C7-6EAED4C02576}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\interfacegame\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\entities\\entities\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D196355-F49A-4217-B505-4EA51B74C18B}|Entities\\Entities.csproj|solutionrelative:entities\\entities\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|c:\\users\\timeware\\documents\\projetos\\gamestoreddd\\web_ecommerce\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0AF8E897-E98D-45F6-92BC-19D379F39707}|Web_ECommerce\\Web_ECommerce.csproj|solutionrelative:web_ecommerce\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -158,64 +170,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 8,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CompraUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\CompraUsuario.cs",
-              "RelativeDocumentMoniker": "Entities\\Entities\\CompraUsuario.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\CompraUsuario.cs",
-              "RelativeToolTip": "Entities\\Entities\\CompraUsuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T14:46:33.6Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T17:38:08.455Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Web_ECommerce\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-18T21:07:55.672Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Index.cshtml",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Games\\Index.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Index.cshtml",
-              "RelativeToolTip": "Web_ECommerce\\Views\\Games\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-18T20:58:13.992Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
@@ -230,50 +186,158 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Web_ECommerce\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "CompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\CompraUsuario.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\CompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\CompraUsuario.cs",
+              "RelativeToolTip": "Entities\\Entities\\CompraUsuario.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwD8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T17:37:16.741Z",
+              "WhenOpened": "2026-01-16T14:46:33.6Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACgAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T17:38:08.455Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAqwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T21:07:55.672Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Games\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Index.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Games\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T20:58:13.992Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InterfaceGenericaApp.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceGenericaApp.cs",
+              "RelativeDocumentMoniker": "ApplicationApp\\Interfaces\\InterfaceGenericaApp.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceGenericaApp.cs",
+              "RelativeToolTip": "ApplicationApp\\Interfaces\\InterfaceGenericaApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T16:03:09.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InterfaceProductApp.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "RelativeDocumentMoniker": "ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "RelativeToolTip": "ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:54:58.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FinalizarCompra.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAqwFsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T14:35:33.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InterfaceCompraUsuarioApp.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "RelativeDocumentMoniker": "ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "RelativeToolTip": "ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:54:49.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompraUsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "RelativeToolTip": "Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAiwH0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:59:12.504Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "GamesController.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\GamesController.cs",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\GamesController.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\GamesController.cs",
-              "RelativeToolTip": "Web_ECommerce\\Controllers\\GamesController.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAGQAAAAiAAAAAAAAAA==",
+              "Title": "RepositoryCompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwGEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T14:32:46.785Z",
+              "WhenOpened": "2026-01-16T14:32:07.249Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Startup.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Startup.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Startup.cs",
               "RelativeDocumentMoniker": "Web_ECommerce\\Startup.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Startup.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Startup.cs",
               "RelativeToolTip": "Web_ECommerce\\Startup.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwDwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-16T17:31:04.862Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Program.cs",
               "RelativeDocumentMoniker": "Web_ECommerce\\Program.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Program.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Program.cs",
               "RelativeToolTip": "Web_ECommerce\\Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -282,76 +346,138 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "Web_ECommerce\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAiwL8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:32:46.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Web_ECommerce\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowCIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:37:16.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Game.cs",
+              "RelativeDocumentMoniker": "Entities\\Entities\\Game.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Game.cs",
+              "RelativeToolTip": "Entities\\Entities\\Game.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwD8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:19:26.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MinhasCompras.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\CompraUsuario\\MinhasCompras.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\CompraUsuario\\MinhasCompras.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\CompraUsuario\\MinhasCompras.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\CompraUsuario\\MinhasCompras.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAG4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T14:09:31.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "ListarProdutosCarrinhoUsuario.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
               "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
               "RelativeToolTip": "Web_ECommerce\\Views\\Games\\ListarProdutosCarrinhoUsuario.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-16T13:02:35.913Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CompraUsuarioController.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
-              "RelativeToolTip": "Web_ECommerce\\Controllers\\CompraUsuarioController.cs",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAUwHwAAAAiAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "HelpQrCode.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Models\\HelpQrCode.cs",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Models\\HelpQrCode.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Models\\HelpQrCode.cs",
+              "RelativeToolTip": "Web_ECommerce\\Models\\HelpQrCode.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEYAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:59:12.504Z",
+              "WhenOpened": "2026-01-19T13:33:34.96Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "RelativeToolTip": "Web_ECommerce\\Views\\Games\\Create.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T12:55:35.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeToolTip": "Web_ECommerce\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "ViewState": "AgIAAD8AAAAAAAAAAAAiwFQAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T13:38:03.584Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T13:38:03.584Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 20,
               "Title": "20260118203804_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Migrations\\20260118203804_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Migrations\\20260118203804_InitialCreate.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260118203804_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Migrations\\20260118203804_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Migrations\\20260118203804_InitialCreate.cs",
               "RelativeToolTip": "Infrastructure\\Migrations\\20260118203804_InitialCreate.cs",
               "ViewState": "AgIAACgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-18T20:38:04.829Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-18T20:38:04.829Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 21,
               "Title": "TipoUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoUsuario.cs",
               "RelativeDocumentMoniker": "Entities\\Entities\\Enums\\TipoUsuario.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoUsuario.cs",
               "RelativeToolTip": "Entities\\Entities\\Enums\\TipoUsuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T17:53:08.796Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T17:53:08.796Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 24,
               "Title": "MyUserClaimsFactory.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
               "RelativeDocumentMoniker": "Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
               "RelativeToolTip": "Web_ECommerce\\Data\\MyUserClaimsFactory.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -359,11 +485,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 23,
               "Title": "TipoEntrega.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoEntrega.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoEntrega.cs",
               "RelativeDocumentMoniker": "Entities\\Entities\\Enums\\TipoEntrega.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoEntrega.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\TipoEntrega.cs",
               "RelativeToolTip": "Entities\\Entities\\Enums\\TipoEntrega.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -371,11 +497,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 22,
               "Title": "EnumEstadoCompra.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
               "RelativeDocumentMoniker": "Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
               "RelativeToolTip": "Entities\\Entities\\Enums\\EnumEstadoCompra.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -383,11 +509,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 25,
               "Title": "ScaffoldingReadMe.txt",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\ScaffoldingReadMe.txt",
               "RelativeDocumentMoniker": "Web_ECommerce\\ScaffoldingReadMe.txt",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\ScaffoldingReadMe.txt",
               "RelativeToolTip": "Web_ECommerce\\ScaffoldingReadMe.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
@@ -395,23 +521,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "FinalizarCompra.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
-              "RelativeToolTip": "Web_ECommerce\\Views\\CompraUsuario\\FinalizarCompra.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T14:35:33.295Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 26,
               "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Data\\ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Web_ECommerce\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Data\\ApplicationDbContext.cs",
               "RelativeToolTip": "Web_ECommerce\\Data\\ApplicationDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -419,11 +533,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 28,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\appsettings.json",
               "RelativeDocumentMoniker": "Web_ECommerce\\appsettings.json",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\appsettings.json",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\appsettings.json",
               "RelativeToolTip": "Web_ECommerce\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -431,11 +545,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 29,
               "Title": "AppCompraUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
               "RelativeDocumentMoniker": "ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
               "RelativeToolTip": "ApplicationApp\\OpenApp\\AppCompraUsuario.cs",
               "ViewState": "AgIAAEAAAAAAAAAAAADwvzsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -443,11 +557,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 27,
               "Title": "RepositoryGame.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
               "RelativeToolTip": "Infrastructure\\Repository\\Repositories\\RepositoryGame.cs",
               "ViewState": "AgIAADUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -455,11 +569,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 31,
               "Title": "IServiceCompraUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
               "RelativeDocumentMoniker": "Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
               "RelativeToolTip": "Domain\\Interfaces\\InterfaceServices\\IServiceCompraUsuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -467,11 +581,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 30,
               "Title": "ContextBase.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Configuration\\ContextBase.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Configuration\\ContextBase.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Configuration\\ContextBase.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Configuration\\ContextBase.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Configuration\\ContextBase.cs",
               "RelativeToolTip": "Infrastructure\\Configuration\\ContextBase.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAA7wCYAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -479,23 +593,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "RepositoryCompraUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
-              "RelativeToolTip": "Infrastructure\\Repository\\Repositories\\RepositoryCompraUsuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T14:32:07.249Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 32,
               "Title": "RepositoryGenerics.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
               "RelativeToolTip": "Infrastructure\\Repository\\Generics\\RepositoryGenerics.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -503,11 +605,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 34,
               "Title": "ICompraUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
               "RelativeDocumentMoniker": "Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
               "RelativeToolTip": "Domain\\Interfaces\\InterfaceCompraUsuario\\ICompraUsuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -515,11 +617,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 33,
               "Title": "ServiceGame.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Services\\ServiceGame.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Services\\ServiceGame.cs",
               "RelativeDocumentMoniker": "Domain\\Services\\ServiceGame.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Services\\ServiceGame.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Services\\ServiceGame.cs",
               "RelativeToolTip": "Domain\\Services\\ServiceGame.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -527,11 +629,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 35,
               "Title": "IGame.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceGame\\IGame.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceGame\\IGame.cs",
               "RelativeDocumentMoniker": "Domain\\Interfaces\\InterfaceGame\\IGame.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceGame\\IGame.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Domain\\Interfaces\\InterfaceGame\\IGame.cs",
               "RelativeToolTip": "Domain\\Interfaces\\InterfaceGame\\IGame.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -539,23 +641,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Game.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Game.cs",
-              "RelativeDocumentMoniker": "Entities\\Entities\\Game.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Game.cs",
-              "RelativeToolTip": "Entities\\Entities\\Game.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T14:19:26.419Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 36,
               "Title": "Base.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Base.cs",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Base.cs",
               "RelativeDocumentMoniker": "Entities\\Entities\\Base.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities\\Base.cs",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Entities\\Entities\\Base.cs",
               "RelativeToolTip": "Entities\\Entities\\Base.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -563,11 +653,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 39,
               "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
               "RelativeToolTip": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -575,11 +665,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 38,
               "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "RelativeToolTip": "Web_ECommerce\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -587,51 +677,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 37,
               "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Timeware\\Documents\\Projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeToolTip": "Web_ECommerce\\Views\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-16T13:06:07.665Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Create.cshtml",
-              "RelativeDocumentMoniker": "Web_ECommerce\\Views\\Games\\Create.cshtml",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Web_ECommerce\\Views\\Games\\Create.cshtml",
-              "RelativeToolTip": "Web_ECommerce\\Views\\Games\\Create.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T12:55:35.471Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "InterfaceProductApp.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
-              "RelativeDocumentMoniker": "ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
-              "RelativeToolTip": "ApplicationApp\\Interfaces\\InterfaceProductApp.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:54:58.969Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "InterfaceCompraUsuarioApp.cs",
-              "DocumentMoniker": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
-              "RelativeDocumentMoniker": "ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
-              "ToolTip": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
-              "RelativeToolTip": "ApplicationApp\\Interfaces\\InterfaceCompraUsuarioApp.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:54:49.04Z"
             }
           ]
         }

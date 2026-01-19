@@ -58,7 +58,6 @@ namespace Web_ECommerce
             services.AddScoped<InterfaceCompraUsuarioApp, AppCompraUsuario>();
 
             // SERVIÇO DOMINIO
-            // Use Scoped pois dependem das Interfaces de Domínio/Repositório
             services.AddScoped<IServiceGame, ServiceGame>();
             services.AddScoped<IServiceCompraUsuario, ServiceCompraUsuario>();
         }

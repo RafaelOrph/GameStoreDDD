@@ -116,7 +116,7 @@ namespace Web_ECommerce.Controllers
         }
 
         [HttpPost("/api/FinalizarCompra")]
-        public async Task<IActionResult> FinalizarCompra(CompraUsuario compraUsuario)
+        public async Task<IActionResult> ProcessarCheckOut(CompraUsuario compraUsuario)
         {
             var user = await _userManager.GetUserAsync(User);
 
@@ -134,6 +134,27 @@ namespace Web_ECommerce.Controllers
                 string chaveAcesso = Guid.NewGuid().ToString().Substring(0, 10).ToUpper();
             }
             return RedirectToAction("MinhasCompras");
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> Comprar(int id)
+        {
+            var usuario = await _userManager.GetUserAsync(User);
+
+            if (usuario != null)
+            {
+                await _InterfaceCompraUsuarioApp.Add(new CompraUsuario
+                {
+                    IdGame = id,
+                    QtdCompra = 1, 
+                    Estado = EnumEstadoCompra.Game_Carrinho,
+                    UserId = usuario.Id
+                });
+
+                return RedirectToAction("FinalizarCompra");
+            }
+
+            return RedirectToPage("/Account/Login", new { area = "Identity" });
         }
     }
 }

@@ -52,3 +52,19 @@ C:\Users\james bond\Documents\projetos\GameStoreDDD\ApplicationApp\obj\Debug\net
 C:\Users\james bond\Documents\projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\Applicat.6086FC76.Up2Date
 C:\Users\james bond\Documents\projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.dll
 C:\Users\james bond\Documents\projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.pdb
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\bin\Debug\netcoreapp3.1\ApplicationApp.deps.json
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\bin\Debug\netcoreapp3.1\ApplicationApp.dll
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\bin\Debug\netcoreapp3.1\ApplicationApp.pdb
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\bin\Debug\netcoreapp3.1\Domain.dll
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\bin\Debug\netcoreapp3.1\Entities.dll
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\bin\Debug\netcoreapp3.1\Domain.pdb
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\bin\Debug\netcoreapp3.1\Entities.pdb
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.csproj.AssemblyReference.cache
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.AssemblyInfoInputs.cache
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.AssemblyInfo.cs
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.csproj.CoreCompileInputs.cache
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.sourcelink.json
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\Applicat.6086FC76.Up2Date
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.dll
+C:\Users\Timeware\Documents\Projetos\GameStoreDDD\ApplicationApp\obj\Debug\netcoreapp3.1\ApplicationApp.pdb
