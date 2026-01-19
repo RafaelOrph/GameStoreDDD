@@ -1,18 +1,57 @@
-﻿@{
+﻿@model IEnumerable<Entities.Entities.Game>
+
+@{
     ViewData["Title"] = "Home Page";
 }
 
-<div class="input-group mb-3">
-    <input type="text" class="form-control" id="descricao" placeholder="Buscar Games" arial-label="Buscar Games" arial-describedby="button-addon2" />
-    <div class="input-group-append">
-        <button class="btn btn-outline-secondary" type="button" id="buscar">Buscar</button>
+<form asp-controller="Home" asp-action="Index" method="get">
+    <div class="input-group mb-3">
+        <input type="text" name="buscarDescricao" class="form-control"
+               placeholder="Buscar Games por nome..." value="@ViewData["FiltroAtual"]" />
+        <div class="input-group-append">
+            <button class="btn btn-outline-secondary" type="submit">Buscar</button>
+            <a asp-action="Index" class="btn btn-outline-danger">Limpar</a>
+        </div>
     </div>
-</div>
-
-
+</form>
 
 <div class="row" id="DivVenda">
-
+    <table class="table">
+        <thead>
+            <tr>
+                <th>@Html.DisplayNameFor(model => model.Nome)</th>
+                <th>Imagem</th>
+                <th>@Html.DisplayNameFor(model => model.Descricao)</th>
+                <th>@Html.DisplayNameFor(model => model.Valor)</th>
+                <th>@Html.DisplayNameFor(model => model.QtdEstoque)</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.Any())
+            {
+                foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.Nome)</td>
+                        <td>
+                            @if (!string.IsNullOrWhiteSpace(item.Url))
+                            {
+                                <img width="80" height="80" src="@item.Url" />
+                            }
+                        </td>
+                        <td>@Html.DisplayFor(modelItem => item.Descricao)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Valor)</td>
+                        <td>@Html.DisplayFor(modelItem => item.QtdEstoque)</td>
+                        <td>
+                            <a asp-controller="Games" asp-action="Details" asp-route-id="@item.Id">Comprar</a>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
 </div>
 
-<script src="~/lib/jquery/dist/jquery.js"></script>
+@section Scripts {
+    <script src="~/js/jsGamesVenda.js"></script>
+}

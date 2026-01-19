@@ -16,7 +16,6 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 
-
 namespace Web_ECommerce
 {
     public class Startup
@@ -28,14 +27,12 @@ namespace Web_ECommerce
 
         public IConfiguration Configuration { get; }
 
-        // This method gets called by the runtime. Use this method to add services to the container.
         public void ConfigureServices(IServiceCollection services)
         {
             services.AddDbContext<ContextBase>(options =>
-        options.UseSqlServer(
-            Configuration.GetConnectionString("DefaultConnection")));
+                options.UseSqlServer(
+                    Configuration.GetConnectionString("DefaultConnection")));
 
-            // Configuração do Identity
             services.AddDefaultIdentity<ApplicationUser>(options =>
             {
                 options.SignIn.RequireConfirmedAccount = true;
@@ -47,22 +44,25 @@ namespace Web_ECommerce
             services.AddControllersWithViews();
             services.AddRazorPages();
 
+            // --- CORREÇÃO AQUI: MUDANÇA DE SINGLETON PARA SCOPED ---
+
             // INTERFACE E REPOSITORIO
-            services.AddSingleton(typeof(IGeneric<>), typeof(RepositoryGenerics<>));
-            services.AddSingleton<IGame, RepositoryGame>();
-            services.AddSingleton<ICompraUsuario, RepositoryCompraUsuario>();
-            
+            // Use Scoped pois dependem do DbContext
+            services.AddScoped(typeof(IGeneric<>), typeof(RepositoryGenerics<>));
+            services.AddScoped<IGame, RepositoryGame>();
+            services.AddScoped<ICompraUsuario, RepositoryCompraUsuario>();
+
             // INTERFACE APLICAÇÃO
-            services.AddSingleton<InterfaceGameApp, AppGame>();
-            services.AddSingleton<InterfaceCompraUsuarioApp, AppCompraUsuario>();
+            // Use Scoped pois dependem dos Repositórios
+            services.AddScoped<InterfaceGameApp, AppGame>();
+            services.AddScoped<InterfaceCompraUsuarioApp, AppCompraUsuario>();
 
             // SERVIÇO DOMINIO
-            IServiceCollection serviceCollection = services.AddSingleton<IServiceGame, ServiceGame>();
-            services.AddSingleton<IServiceCompraUsuario, ServiceCompraUsuario>();
-
+            // Use Scoped pois dependem das Interfaces de Domínio/Repositório
+            services.AddScoped<IServiceGame, ServiceGame>();
+            services.AddScoped<IServiceCompraUsuario, ServiceCompraUsuario>();
         }
 
-        // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
         public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
         {
             if (env.IsDevelopment())
@@ -73,7 +73,6 @@ namespace Web_ECommerce
             else
             {
                 app.UseExceptionHandler("/Home/Error");
-                // The default HSTS value is 30 days. You may want to change this for Gameion scenarios, see https://aka.ms/aspnetcore-hsts.
                 app.UseHsts();
             }
             app.UseHttpsRedirection();

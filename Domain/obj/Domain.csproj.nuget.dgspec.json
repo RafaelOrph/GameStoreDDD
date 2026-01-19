@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Domain.csproj": {}
+    "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Domain.csproj": {
+    "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\Domain.csproj",
-        "packagesPath": "C:\\Users\\Timeware\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Domain\\obj\\",
+        "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\james bond\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Timeware\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\james bond\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,15 +26,14 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "netcoreapp3.1": {
             "targetAlias": "netcoreapp3.1",
             "projectReferences": {
-              "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities.csproj": {
-                "projectPath": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities.csproj"
+              "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
+                "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj"
               }
             }
           }
@@ -74,20 +73,20 @@
         }
       }
     },
-    "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities.csproj": {
+    "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities.csproj",
+        "projectUniqueName": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj",
         "projectName": "Entities",
-        "projectPath": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\Entities.csproj",
-        "packagesPath": "C:\\Users\\Timeware\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Timeware\\Documents\\E-COMMERCE-AULA-16\\EcommerceDDD\\EcommerceDDD\\Entities\\obj\\",
+        "projectPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\Entities.csproj",
+        "packagesPath": "C:\\Users\\james bond\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\james bond\\Documents\\projetos\\GameStoreDDD\\Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Timeware\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\james bond\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -96,7 +95,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {

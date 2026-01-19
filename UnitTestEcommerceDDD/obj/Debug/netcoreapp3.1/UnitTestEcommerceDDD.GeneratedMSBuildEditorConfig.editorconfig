@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = UnitTestEcommerceDDD
-build_property.ProjectDir = C:\Users\Timeware\Documents\E-COMMERCE-AULA-16\EcommerceDDD\EcommerceDDD\UnitTestEcommerceDDD\
+build_property.ProjectDir = C:\Users\james bond\Documents\projetos\GameStoreDDD\UnitTestEcommerceDDD\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false
